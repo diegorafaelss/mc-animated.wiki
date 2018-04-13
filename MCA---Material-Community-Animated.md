@@ -9,7 +9,7 @@ Fade-out effect: _mc-animated anim-fade reverse_
 
 To start we always use _the mc-animated_ class followed by some animation class as an example _anim-fade_.
 
-# Output effects# 
+##  Output effects# 
 
 For practically every class of animation you can use the use of the _reverse_ class so that the animation is reversed.
 
@@ -31,6 +31,6 @@ ex:
 _mc-animated anim-fade slow_
 _mc-animated anim-fade reverse fast_
 
-# Basic start delay of animations
+## Basic start delay of animations
 
 
