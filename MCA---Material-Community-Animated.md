@@ -40,6 +40,6 @@ _delay-test_ - 4 seconds. Used for debug detail how the animation is executed
 
 **Ex.:**
 
-_mc-animated anim-fade delay-slow\
+_mc-animated anim-fade delay-slow_\
 _mc-animated anim-fade delay-fast_
 
