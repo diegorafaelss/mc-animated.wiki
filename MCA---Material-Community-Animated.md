@@ -22,9 +22,9 @@ _mc-animated anim-fade reverse_
 
 By default most of the animations use the duration of 0.225s, but we can accelerate or decelerate the animations, using the classes slow, fast in test.
 
-_slow_ - 0.325 milleseconds
-_fast_ - 0.125 milleseconds
-_test_ - 4 seconds. Used for debug detail how the animation is executed
+_slow_ - 0.325 milleseconds `br`
+_fast_ - 0.125 milleseconds `br`
+_test_ - 4 seconds. Used for debug detail how the animation is executed `br`
 
 ex:
 
