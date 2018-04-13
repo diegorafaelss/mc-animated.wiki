@@ -2,9 +2,8 @@ The project consists of designing a simple structure and animations of component
 
 **ex:**
 
-Fade-in effect:\ _mc-animated anim-fade_
-
-Fade-out effect:\ _mc-animated anim-fade reverse_\
+Fade-in effect: _mc-animated anim-fade_\
+Fade-out effect: _mc-animated anim-fade reverse_\
 
 # Let's go
 
