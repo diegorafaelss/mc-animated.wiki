@@ -1,6 +1,6 @@
 The project consists of designing a simple structure and animations of components and screen transitions, using a declarative form of css classes.
 
-**ex:**
+**Ex:**
 
 Fade-in effect: _mc-animated anim-fade_\
 Fade-out effect: _mc-animated anim-fade reverse_\
