@@ -19,7 +19,7 @@ For practically every class of animation you can use the use of the _reverse_ cl
 _mc-animated anim-fade reverse_
 
 
-# Basic animation speeds
+## Basic animation speeds
 
 By default most of the animations use the duration of 0.225s, but we can accelerate or decelerate the animations, using the classes _slow_ and _fast_, respectively. In addition, you can specify time duration with class _test_ to debug view animation.
 
